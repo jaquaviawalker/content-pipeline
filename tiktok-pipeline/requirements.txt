@@ -1,0 +1,7 @@
+anthropic
+elevenlabs
+requests
+python-dotenv
+openai-whisper
+boto3
+supabase
